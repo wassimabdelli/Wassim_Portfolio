@@ -33,7 +33,7 @@ function MyNavBar() {
         </ul>
 
         <a
-          href="/jj.pdf"
+          href="/Cv_Wassim_Abdelli.pdf"
           download
           className="ml-1 inline-flex items-center gap-1 rounded-full bg-[#A3E635] px-4 py-1.5 text-xs sm:text-sm font-semibold text-slate-950 select-none transition-all duration-200 hover:bg-lime-300 hover:shadow-[0_0_20px_rgba(163,230,53,0.4)] focus:outline-none focus-visible:ring-2 focus-visible:ring-lime-300"
         >
