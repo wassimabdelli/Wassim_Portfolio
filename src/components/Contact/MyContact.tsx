@@ -442,7 +442,7 @@ function MyContact() {
                       autoComplete="name"
                       value={formData.name}
                       onChange={(e) => handleFieldChange('name', e.target.value)}
-                      placeholder="John Doe"
+                      placeholder="Full name"
                       aria-invalid={Boolean(errors.name)}
                       className={`w-full rounded-xl border bg-[#090D16]/80 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-[#A3E635]/60 focus:outline-none focus:ring-2 focus:ring-[#A3E635]/20 transition-all ${
                         errors.name ? 'border-rose-500/60' : 'border-white/10'
@@ -475,7 +475,7 @@ function MyContact() {
                       onChange={(e) =>
                         handleFieldChange('email', e.target.value)
                       }
-                      placeholder="john@company.com"
+                      placeholder="name@company.com"
                       aria-invalid={Boolean(errors.email)}
                       className={`w-full rounded-xl border bg-[#090D16]/80 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-[#A3E635]/60 focus:outline-none focus:ring-2 focus:ring-[#A3E635]/20 transition-all ${
                         errors.email ? 'border-rose-500/60' : 'border-white/10'
